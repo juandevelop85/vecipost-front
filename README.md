@@ -42,12 +42,11 @@ Esta aplicacion actualemente requiere lo siguientes plugins.
 | Plugin | README |
 | ------ | ------ |
 | sequelize | [https://sequelize.org/] |
-| pg | [https://github.com/brianc/node-postgres] |
+| pg | [https://github.com/briandevelop85/vecipost](https://github.com/juandevelop85/vecipost) |
 | pg-hstore | [https://github.com/scarney81/pg-hstore] |
 | jest | [https://jestjs.io/] |
 | webpack | [https://github.com/webpack/webpack] |
 | babel | [https://babel.dev/docs/en/next/babel-core] |
-
 
 
 ## License
@@ -56,15 +55,30 @@ MIT
 
 **Free Software, Hell Yeah!**
 
-[//]: # (These are reference links used in the body of this note and get stripped out when the markdown processor does its job. There is no need to format nicely because it shouldn't be seen. Thanks SO - http://stackoverflow.com/questions/4823468/store-comments-in-markdown-syntax)
+---
 
-   [back]: <https://github.com/juandevelop85/vecipost>
-   [front]: <https://github.com/juandevelop85/vecipost-front>
-   [node.js]: <http://nodejs.org>
-   [Twitter Bootstrap]: <http://twitter.github.com/bootstrap/>
-   [@tjholowaychuk]: <http://twitter.com/tjholowaychuk>
-   [express]: <http://expressjs.com>
-   [ReactJs]: <https://reactjs.org/>
-   [pm2]: <https://pm2.keymetrics.io/>
+## TypeScript Migration Guide
 
-   
+### Overview
+This project now supports TypeScript alongside JavaScript for the React frontend. This guide will help developers migrate existing JavaScript files to TypeScript incrementally and maintain code quality.
+
+### Migration Steps
+1. **Rename Files:** Change file extensions from `.js` or `.jsx` to `.ts` or `.tsx` respectively.
+2. **Add Types:** Start adding type annotations to functions, component props, and state.
+3. **Use Typings:** Leverage installed `@types` packages for React, Redux, and other libraries.
+4. **Fix Errors:** Address TypeScript compiler errors and ESLint warnings.
+5. **Update Imports:** Adjust imports if needed to support TypeScript modules.
+6. **Test Thoroughly:** Run Jest tests to ensure type-safe code works as expected.
+
+### Tips
+- Use `any` type sparingly to gradually improve typing.
+- Use interfaces or type aliases for component props and state.
+- Utilize React's `FC` type for functional components.
+- Refer to `tsconfig.json` for compiler options.
+
+### Additional Resources
+- [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
+- [React TypeScript Cheatsheet](https://react-typescript-cheatsheet.netlify.app/)
+
+---
+
